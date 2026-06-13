@@ -2,7 +2,7 @@
 
 **Front-end developer · Martial artist · Pittsburgh**
 
-I build clean, dependency-free web experiences — HTML, CSS, and JS first, frameworks when they earn their place. Currently pursuing front-end roles in Pittsburgh or remote while training BJJ and Soo Bahk Do.
+I build clean, dependency-free web experiences — HTML, CSS, and JS first, frameworks when they earn their place. Currently pursuing front-end roles in Pittsburgh or remote.
 
 🌐 **Portfolio:** [jjkneiss.github.io](https://jjkneiss.github.io)
 
