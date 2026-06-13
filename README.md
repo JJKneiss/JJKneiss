@@ -1,7 +1,27 @@
-### Hi there, I'm Jay👋
+# Hi, I'm Jamie Kneiss 👋
 
-I’m a tenacious, results oriented Frontend Web Developer with a penchant for optimization where possible. I'm always trying to learn something new, whether that’s behind a monitor, in the garage woodworking, in front of a client, or at home learning to cook a new meal. I’m an open book and I’m always willing to talk where time permits, feel free to reach out.
+**Front-end developer · Martial artist · Pittsburgh**
 
-- 🌱 I’m currently building my skills in the backend
-- 👯 I’m always willing to collaborate on something!
-- 📫 Add me on LinkedIn (https://www.linkedin.com/in/jjkneiss/) to reach out! 
+I build clean, dependency-free web experiences — HTML, CSS, and JS first, frameworks when they earn their place. Currently pursuing front-end roles in Pittsburgh or remote while training BJJ and Soo Bahk Do.
+
+🌐 **Portfolio:** [jjkneiss.github.io](https://jjkneiss.github.io)
+
+---
+
+### 🛠 Stack
+
+![HTML](https://img.shields.io/badge/HTML-informational?style=flat&logo=html&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-informational?style=flat&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-informational?style=flat&logo=javascript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-informational?style=flat&logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-informational?style=flat&logo=wordpress&logoColor=white) ![React](https://img.shields.io/badge/React-informational?style=flat&logo=react&logoColor=white)
+
+### 📚 Currently learning
+
+Python, data analytics, BJJ
+
+---
+
+### 📊 GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=jjkneiss&show_icons=true&theme=default&hide_border=true)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=jjkneiss&theme=default&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jjkneiss&layout=compact&theme=default&hide_border=true)
