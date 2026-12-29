@@ -4,7 +4,7 @@
 
 I build clean, dependency-free web experiences — HTML, CSS, and JS first, frameworks when needed. Currently pursuing front-end roles in Pittsburgh or remote.
 
-🌐 **Portfolio:** [jjkneiss.github.io](https://jjkneiss.github.io)
+🌐 **Portfolio:** [jamiekneiss.com](https://jamiekneiss.com/)
 
 ---
 
